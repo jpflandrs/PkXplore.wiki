@@ -50,4 +50,4 @@ You may choose a part of the alignment to eliminate "strange" observations (some
 
 This is also a way to get an experimental demonstration of the influence of signal amont on phylogeny.
 
-
+## Download the results
