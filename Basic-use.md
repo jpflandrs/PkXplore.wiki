@@ -2,6 +2,7 @@
 
 This website has been initially designed in the aim to teach/learn the basis of phylogeny. This chapter is only a very short explanation and you must follow your teacher instructions first. 
 
+More technical informations on [GitHub page](https://github.com/jpflandrs/PkXplore) and the [previous page](https://github.com/jpflandrs/PkXplore/wiki)
 ## Select a bank
 
 Depending of your working schedule, you have to select the "bank" : a database of sequences extracted from RefSeq (Bacteria) or from RefSeq and Genbank (for Archaea).
