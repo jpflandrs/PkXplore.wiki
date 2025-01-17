@@ -27,6 +27,10 @@ It is also a way to explain some aspect of the analysis of bacteria communities 
  - We use it also to understand the taxonomy discrepencies between various methods before using more sophisticated but also more complex methods like MSA/Core genome phylogeny.
  - For us it is also a way to quickly know the density of the genomes in RefSeq around a given target.
   
+## Use
+
+Hopefully the use is straightforward... even without [A short guide](https://github.com/jpflandrs/PkXplore/wiki/Basic-use)
+
 ## Limitations
 - The exploratory process is done by using _one_ sequence only
 - In this version the 23S database has not been given, and there are no protein databases (but the final version expected soon will contain them)
