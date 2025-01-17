@@ -30,6 +30,7 @@ It is also a way to explain some aspect of the analysis of bacteria communities 
 ## Use
 
 Hopefully the use is straightforward... even without [A short guide](https://github.com/jpflandrs/PkXplore/wiki/Basic-use)
+And don't forget to download the results to continue the analysis with other programs like [SeaView](https://doua.prabi.fr/software/seaview).
 
 ## Limitations
 - The exploratory process is done by using _one_ sequence only
