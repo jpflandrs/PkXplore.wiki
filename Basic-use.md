@@ -26,7 +26,7 @@ The prefix "c" identifies a bank containing _also_ "candidatus" (or candidate) s
 
 The first phase uses NCBI Blast. Blast detect similarities between the query and a database of sequences. Here we study only the nucleic sequence of a given protein or, more frequently the sequence of ribosomal RNA (as DNA, called rDNA).
 
-Blast results are sorted by  “expect value” (E-values) that estimates how many matches would have occurred at a given score by chance. Here we can select from 30 to 100 sequences from the database that share "some" similarities with the query.
+Blast results are sorted by  “expect value” (E-values) that estimates how many matches would have occurred at a given score by chance. Here we can select from 30 to 70 sequences from the database that share "some" similarities with the query.
 
 Depending of your work you will have to choose a different number of recruited sequences
 
