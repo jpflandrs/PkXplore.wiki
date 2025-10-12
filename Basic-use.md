@@ -23,7 +23,7 @@ We select the sequences from their quality:
 But also for their representativity
 * Type strain is like a prototype of a species and is described during the initial publication of the species. It may not be well chosen and may not be at the center of the currently identified strains. In most of the cases T has a good value. Unfortunately the quality of the genomes may be low.
 * Representative genomes are both taxonomically accurate and of the best quality available.
-* A selection of TERG sequences = Type Strains or From Ensembl! or Representative or (declared as) complete Genome
+* A selection of TERGS sequences = Type Strains or From Ensembl! or Representative or (declared as) complete Genome or "S" scaffold.
 
 The prefix "c" identifies a bank containing _also_ "candidatus" (or candidate) species, group on prokaryotes being at a given taxonomy level but currently uncultivated. Note that this identification may vary and this is why we built this special Blast bank. 
 
