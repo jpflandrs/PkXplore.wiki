@@ -14,16 +14,20 @@ The proteins are only containing Bacteria data (prefix is "ba"), the 16S, 23S an
 TRECS is an acronym for Type+Representative[Reference]+Complete+Scaffold. 
 
 We select the sequences from their quality: 
-* Reference or Representative are selected by the NCBI on the basis of the genome assembly quality and representativity
-* Complete genome are expected to be of good quality as the assembly has been successful
-* The confidence for Contig and Scaffold is lower
-* Sequences quoted "U" are extracted for the genomes of the _lowest quality_. 
+* Reference or Representative (R) are selected by the NCBI on the basis of the genome assembly quality and representativity
+* Complete genome (G) are expected to be of good quality as the assembly has been successful
+* Chromosome (C) is of low signification (may be complete, but may be not...)
+* The confidence for Contig (U) and Scaffold is lower (S)
+* Sequences quoted "U" are of the _lowest quality_. 
  
 But also for their representativity
 * Type strain is like a prototype of a species and is described during the initial publication of the species. It may not be well chosen and may not be at the center of the currently identified strains. In most of the cases T has a good value. Unfortunately the quality of the genomes may be low.
 * Representative genomes are both taxonomically accurate and of the best quality available.
- 
+* A selection of TERG sequences = Type Strains or From Ensembl! or Representative or (declared as) complete Genome
+
 The prefix "c" identifies a bank containing _also_ "candidatus" (or candidate) species, group on prokaryotes being at a given taxonomy level but currently uncultivated. Note that this identification may vary and this is why we built this special Blast bank. 
+
+Banks are from Archaea ("Arc") or Bacteria ("Bac") and are "global" (whole collection) or "sans_c" (without candidatus) and the sequences are either selected on a quality/representativity basis ("TREG") or without selection ("nonSelection")
 
 ## Select the number of recruited sequences
 
