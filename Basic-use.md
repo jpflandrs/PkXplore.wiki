@@ -8,11 +8,9 @@ A first lesson : [understanding the methodology of phylogeny reconstruction](htt
 
 ## Select a bank
 
-The content of the banks will soon change and this is the documentation for the new database !!!
+Depending of your working schedule, you have to select the "bank" : a database of sequences extracted from RefSeq (Bacteria prefix is "Bac") or from RefSeq and Genbank (for Archaea prefix is "Arc").
 
-Depending of your working schedule, you have to select the "bank" : a database of sequences extracted from RefSeq (Bacteria) or from RefSeq and Genbank (for Archaea).
-
-The proteins are only containing Bacteria data (prefix is "ba"), the 16S, 23S and 5S contains both Bacteria and Archaea. 
+The proteins are only containing Bacteria data (prefix is "Bac"), the 16S, 23S and 5S contains both Bacteria and Archaea. 
 TRECS is an acronym for Type+Representative[Reference]+Complete+Scaffold. 
 
 We select the sequences from their quality: 
