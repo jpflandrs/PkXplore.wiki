@@ -19,6 +19,9 @@ We select the sequences from their quality:
 * Chromosome (C) is of low signification (may be complete, but may be not...)
 * The confidence for Contig (U) and Scaffold is lower (S)
 * Sequences quoted "U" are of the _lowest quality_. 
+Some additional categories are 
+* in Ensembl! (E)
+* in GTDB (D)
  
 But also for their representativity
 * Type strain is like a prototype of a species and is described during the initial publication of the species. It may not be well chosen and may not be at the center of the currently identified strains. In most of the cases T has a good value. Unfortunately the quality of the genomes may be low.
