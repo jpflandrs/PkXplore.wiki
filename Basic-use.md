@@ -58,3 +58,5 @@ You may choose a part of the alignment to eliminate "strange" observations (some
 This is also a way to get an experimental demonstration of the influence of signal amont on phylogeny.
 
 ## Download the results
+
+This may not work with some browser and the recommended browsers are bases on Chromium (as we use Chromium during these tutorials).
