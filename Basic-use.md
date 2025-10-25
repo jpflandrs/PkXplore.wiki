@@ -1,6 +1,6 @@
 # Basic use
 
-This website has been initially designed in the aim to teach/learn the basis of phylogeny. This chapter is only a very short explanation and you must follow your teacher instructions first. 
+This website has been initially designed in the aim to teach/learn the basis of phylogeny. This chapter is only a very short explanation and you must follow your teacher instructions first. We will use Chromium as web-browser (some other may also work).
 
 More technical informations on [GitHub page](https://github.com/jpflandrs/PkXplore) and the [previous page](https://github.com/jpflandrs/PkXplore/wiki)
 
