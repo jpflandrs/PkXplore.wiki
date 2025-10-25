@@ -8,7 +8,7 @@ A first lesson : [understanding the methodology of phylogeny reconstruction](htt
 
 ## Select a bank
 
-Depending of your working schedule, you have to select the "bank" : a database of sequences extracted from RefSeq (Bacteria prefix is "Bac") or from RefSeq and Genbank (for Archaea prefix is "Arc").
+Depending of your working schedule, you have to select the "bank" : a database of sequences extracted from RefSeq (Bacteria prefix is "Bac") or from RefSeq and Genbank (for Archaea prefix is "Arc"). Current banks have been build (Sept 27 2025) from a downloading from Genbank and Refseq done in the last week of July 2025.
 
 The proteins are only containing Bacteria data (prefix is "Bac"), the 16S, 23S and 5S contains both Bacteria and Archaea. 
 TRECS is an acronym for Type+Representative[Reference]+Complete+Scaffold. 
@@ -43,7 +43,7 @@ Depending of your work you will have to choose a different number of recruited s
 ## Submit
 
 And wait... 
-* Blast outputs are quickly obtained. Then the sequences to be studied further are collected and a first picture is obtained : the unaligned collection of the sequences (query first).
+* Blast outputs are quickly obtained. Then the sequences to be studied further are collected and a first picture is obtained : the unaligned collection of the sequences (query first).  
 
 * Alignment (obtained by MAFFT) is slower but you will obtain the picture of the alignement.
 
